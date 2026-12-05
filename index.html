@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Берёзовская ДШИ им. В. К. Шишкина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header" id="top">
+  <a class="brand" href="#top"><span class="clef">𝄞</span><span>Берёзовская<br>ДШИ им. В. К. Шишкина</span></a>
+  <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a href="#about">О школе</a><a href="#directions">Направления</a><a href="#news">Новости</a><a href="#contacts">Контакты</a>
+  </nav>
+  <a class="button small" href="#contacts">Записаться</a>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">Детская школа искусств <span></span></div>
+    <h1>Искусство<br>начинается здесь</h1>
+    <p>Развиваем талант, вдохновляем<br>и открываем мир искусства вместе</p>
+    <a class="button" href="#about">Узнать больше <b>→</b></a>
+  </div>
+  <img class="hero-image" src="assets/hero-art.jpg" alt="Скульптура, кисти и палитра художника">
+</section>
+
+<section class="section directions" id="directions">
+  <div class="section-heading"><span></span><h2>Направления обучения</h2><span></span></div>
+  <div class="direction-grid">
+    <a class="direction-card" href="#contacts"><i class="icon music">♫</i><span>Музыкальное<br>искусство</span><b>→</b></a>
+    <a class="direction-card" href="#contacts"><i class="icon palette">◉</i><span>Изобразительное<br>искусство</span><b>→</b></a>
+    <a class="direction-card" href="#contacts"><i class="icon masks">◡</i><span>Театральное<br>искусство</span><b>→</b></a>
+    <a class="direction-card" href="#contacts"><i class="icon dance">✧</i><span>Хореография</span><b>→</b></a>
+    <a class="direction-card" href="#contacts"><i class="icon violin">♬</i><span>Фольклорное<br>искусство</span><b>→</b></a>
+  </div>
+</section>
+
+<section class="about section" id="about">
+  <img src="assets/piano.jpg" alt="Фортепиано и нотные листы в музыкальном классе">
+  <div class="about-copy">
+    <h2>О нашей школе</h2>
+    <p>Берёзовская детская школа искусств им. В. К. Шишкина — это пространство для творчества, развития и вдохновения. Здесь каждый ребёнок может раскрыть свои способности и найти занятие по душе.</p>
+    <a class="button" href="#contacts">Узнать больше <b>→</b></a>
+  </div>
+</section>
+
+<section class="section news" id="news">
+  <div class="section-heading"><span></span><h2>Новости и события</h2><span></span></div>
+  <div class="news-grid">
+    <article class="news-card"><img src="assets/news-piano.jpg" alt="Фортепиано"><div><small>15 мая 2025</small><h3>Отчётный концерт учащихся школы</h3><a href="#contacts">Читать подробнее →</a></div></article>
+    <article class="news-card"><img src="assets/news-art.jpg" alt="Палитра и художественные материалы"><div><small>8 мая 2025</small><h3>Выставка работ юных художников</h3><a href="#contacts">Читать подробнее →</a></div></article>
+    <article class="news-card"><img src="assets/news-stage.jpg" alt="Сцена и микрофон"><div><small>1 мая 2025</small><h3>Фестиваль искусств «Вдохновение»</h3><a href="#contacts">Читать подробнее →</a></div></article>
+  </div>
+</section>
+</main>
+
+<footer id="contacts">
+  <div class="footer-main">
+    <a class="brand footer-brand" href="#top"><span class="clef">𝄞</span><span>Берёзовская<br>ДШИ им. В. К. Шишкина</span></a>
+    <div class="contact-list"><p>⌖　г. Берёзовский, ул. Театральная, д. 1</p><p>☎　+7 (343) 123-45-67</p><p>✉　dshi@ber.ru</p></div>
+    <div class="social"><a href="#contacts" aria-label="ВКонтакте">вк</a><a href="#contacts" aria-label="Телеграм">➤</a><a href="#contacts" aria-label="Видео">▶</a></div>
+  </div>
+  <div class="footer-bottom"><span>© 2025 Берёзовская детская школа искусств им. В. К. Шишкина. Все права защищены.</span><span><a href="#contacts">Политика конфиденциальности</a>　 <a href="mailto:dshi@ber.ru">Обратная связь</a></span></div>
+</footer>
+<script>
+const toggle=document.querySelector('.menu-toggle'), nav=document.querySelector('.nav');
+toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open)});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
+</body></html>
